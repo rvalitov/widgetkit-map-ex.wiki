@@ -13,30 +13,38 @@ Global Javascript functions available:
 
 It may not be obvious how to know the id of desired map if the id is generated randomly. In this case you may put the widget inside a div with predefined HTML _id_ attribute, e.g.:
 
-    <div id="my_map">
-    [widgetkit id="12"]
-    </div>
+```html
+<div id="my_map">
+	[widgetkit id="12"]
+</div>
+```
 
 In this case you can get the id of the widgetkit with the following code:
 
-    <script>
-    jQuery(document).ready(function($){
-    var map_id=$('#my_map').attr('id');
-    });
-    </script>
+```javascript
+<script>
+	jQuery(document).ready(function($){
+		var map_id=$('#my_map').attr('id');
+	});
+</script>
+```
 
 ### Getting the map object
 
 Now we can get the map object by its id:
 
-    <script>
-    var map_object=getWidgetkitMap(map_id);
-    </script>
+```javascript
+<script>
+	var map_object=getWidgetkitMap(map_id);
+</script>
+```
 
 ### Interacting with the map object
 
 Assume, we want to change the zoom level of the map manually:
 
-    <script>
-    map_object.setZoom(8);
-    </script>
+```javascript
+<script>
+	map_object.setZoom(8);
+</script>
+```
