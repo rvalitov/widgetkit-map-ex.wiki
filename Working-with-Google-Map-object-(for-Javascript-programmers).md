@@ -24,7 +24,7 @@ In this case you can get the id of the widgetkit with the following code:
 ```javascript
 <script>
 	jQuery(document).ready(function($){
-		var map_id=$('#my_map').attr('id');
+		var map_id=$('#my_map>div').attr('id');
 	});
 </script>
 ```
