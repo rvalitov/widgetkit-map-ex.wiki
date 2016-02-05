@@ -75,5 +75,12 @@ The first part of the code above defines a [large modal dialog](http://getuikit.
 
 After that we list the locations of our offices - it's an optional part, you may use such approach if you find it useful and user-friendly. Each link opens the location of the selected office in Google Maps in a new window.
 
+## Notice when using Custom HTML Module in Joomla
+When you put your widget inside the Joomla's Custom HTML Module, you need to activate the option that renders the plugin:
+
+![Custom HTML module](https://raw.githubusercontent.com/wiki/rvalitov/widgetkit-map-ex/images/custom-module.jpeg)
+
+Otherwise, the plugin code won't be rendered and you won't see your widget on the page. It's a Joomla-specific behaviour that you should keep in mind when using plugins. 
+
 # Important notes
 You can use the code above with MapEx and with original Yootheme Map widget. However, only the MapEx will display correctly inside the modal. There's a problem with the original [Map widget](http://yootheme.com/demo/widgetkit/joomla/index.php/home/map) when the widget is not rendered correctly when displayed inside the modal dialog: the map tiles are not rendered completely or partly, so the widget is not visible properly. This MapEx widget fixes this issue.
