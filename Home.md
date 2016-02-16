@@ -23,5 +23,6 @@ Welcome to the wiki of the MapEx widget!
 If you experience problems with the widget or it doesn't work as expected, then please, read the following articles:
 
 * [Capturing Debug Output](https://github.com/rvalitov/widgetkit-map-ex/wiki/Capturing-debug-output)
+* [Prerelease versions](https://github.com/rvalitov/widgetkit-map-ex/wiki/Prerelease-versions)
 
 If you couldn't solve your problem, then please create an issue and report it [here](https://github.com/rvalitov/widgetkit-map-ex/issues). May be your problem is already there (you may look through open and closed issues).
