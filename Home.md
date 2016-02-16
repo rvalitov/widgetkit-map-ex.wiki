@@ -17,3 +17,11 @@ Welcome to the wiki of the MapEx widget!
 
 ## For developers
 * [Working with Google Map object (for Javascript programmers)](https://github.com/rvalitov/widgetkit-map-ex/wiki/Working-with-Google-Map-object-(for-Javascript-programmers))
+
+## Troubleshooting
+
+If you experience problems with the widget or it doesn't work as expected, then please, read the following articles:
+
+* [Capturing Debug Output](https://github.com/rvalitov/widgetkit-map-ex/wiki/Capturing-debug-output)
+
+If you couldn't solve your problem, then please create an issue and report it [here](https://github.com/rvalitov/widgetkit-map-ex/issues). May be your problem is already there (you may look through open and closed issues).
