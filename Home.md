@@ -1,4 +1,7 @@
-Welcome to the wiki of the MapEx widget!
+Welcome to the wiki of the MapEx widget! The information provided here is regularly updated and refers to the latest version of the widget. 
+
+If you know how to improve this wiki or can share your examples of using the widget, you are very welcome to contribute, please, read more [here](https://github.com/rvalitov/widgetkit-map-ex/wiki/Improvement-of-the-wiki). You may also participate in improving the widget itself, read more [here](https://github.com/rvalitov/widgetkit-map-ex/wiki/Improvement-of-the-widget).
+
 # Contents
 
 ### [Quick start guide](https://github.com/rvalitov/widgetkit-map-ex/wiki/Quick-start-guide)
@@ -17,6 +20,10 @@ Welcome to the wiki of the MapEx widget!
 
 ## For developers
 * [Working with Google Map object (for Javascript programmers)](https://github.com/rvalitov/widgetkit-map-ex/wiki/Working-with-Google-Map-object-(for-Javascript-programmers))
+
+## How to contribute
+* [Improvement of the Widget](https://github.com/rvalitov/widgetkit-map-ex/wiki/Improvement-of-the-widget)
+* [Improvement of the Wiki](https://github.com/rvalitov/widgetkit-map-ex/wiki/Improvement-of-the-wiki)
 
 ## Troubleshooting
 
