@@ -1,0 +1,7 @@
+The MapEx widget is based on [Google Maps API](https://developers.google.com/maps/documentation/javascript/). All widgets (e.g. the original [Map widget](http://yootheme.com/demo/widgetkit/joomla/index.php/home/map)) and other plugins that use Google Maps API have to include (connect to) this API. However, Google Maps API allows its code to be included only once on a web page. This is a common reason why conflicts between different widgets or plugins appear: each of them tries to include the Google Maps API individually, as a result causing multiple inclusions and therefore the related conflict/error.
+
+You should follow the rule to avoid conflicts: use only one type of Google Map based widgets/plugins on a web page. For example, you can use one or several MapEx widgets together on a page, but you can't mix it with other widgets, e.g. you can't use Map and MapEx widgets on the same page. However, you can spread these widgets so, that one page will contain only Map widgets and another page - only MapEx widgets.
+
+If you suspect that there are conflicts on your web page, then you can check and investigate it using the _Debug mode_ of the MapEx widget. In this mode the widget performs some additional checks including Google Maps API conflicts. More information about activating this mode and reading debug messages is [here](Capturing-debug-output).
+
+ 
