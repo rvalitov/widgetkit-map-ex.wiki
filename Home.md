@@ -18,6 +18,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 * [Map Controls](https://github.com/rvalitov/widgetkit-map-ex/wiki/Map-controls)
 * [Map Styling](https://github.com/rvalitov/widgetkit-map-ex/wiki/Map-styling)
 * [How to show map in lightbox (modal dialog)](https://github.com/rvalitov/widgetkit-map-ex/wiki/How-to-show-map-in-lightbox)
+* [Using MapEx with ZOO](https://github.com/rvalitov/widgetkit-map-ex/wiki/Using-MapEx-with-ZOO)
 
 ## For developers
 * [Working with Google Map object (for Javascript programmers)](https://github.com/rvalitov/widgetkit-map-ex/wiki/Working-with-Google-Map-object-(for-Javascript-programmers))
