@@ -1,4 +1,6 @@
 # Installation process
+First make sure, that your website (hosting) meets the [system requirements](https://github.com/rvalitov/widgetkit-map-ex/wiki/System-requirements).
+
 ## For Joomla!
 1. Download the [latest release](https://github.com/rvalitov/widgetkit-map-ex/releases/latest) of the widget.
 2. Extract the folder _map_ex_ from the downloaded archive to _/administrator/components/com_widgetkit/plugins/widgets_, so that you will have a folder _/administrator/components/com_widgetkit/plugins/widgets/map_ex_.

@@ -7,6 +7,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 ### [Quick start guide](https://github.com/rvalitov/widgetkit-map-ex/wiki/Quick-start-guide)
 
 ## Installation
+* [System requirements](https://github.com/rvalitov/widgetkit-map-ex/wiki/System-requirements)
 * [How to install](https://github.com/rvalitov/widgetkit-map-ex/wiki/How-to-install)
 * [How to update](https://github.com/rvalitov/widgetkit-map-ex/wiki/How-to-update)
 * [How to uninstall](https://github.com/rvalitov/widgetkit-map-ex/wiki/How-to-uninstall)
