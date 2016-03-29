@@ -30,3 +30,6 @@ The appearance of the type controls can be configured. The controls can show as 
 Example of horizontal bar appearance:
 
 ![Horizontal bar](https://raw.githubusercontent.com/wiki/rvalitov/widgetkit-map-ex/images/horizontal-bar.jpg)
+
+### Scale Controls
+The Scale control provides a simple map scale. When enabled, it will always appear in the bottom right corner of the map.
