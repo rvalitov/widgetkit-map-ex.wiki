@@ -14,6 +14,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 
 ## Documentation
 * [First steps](https://github.com/rvalitov/widgetkit-map-ex/wiki/First-steps)
+* [Responsive Behavior](https://github.com/rvalitov/widgetkit-map-ex/wiki/Responsive-behavior)
 * [Map Types](https://github.com/rvalitov/widgetkit-map-ex/wiki/Map-types) 
 * [Map Controls](https://github.com/rvalitov/widgetkit-map-ex/wiki/Map-controls)
 * [Map Styling](https://github.com/rvalitov/widgetkit-map-ex/wiki/Map-styling)
