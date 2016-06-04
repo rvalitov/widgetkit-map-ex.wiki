@@ -16,7 +16,7 @@ SEF URLs have a better look and have a positive impact to get higher SEO ranking
 # Support of SEF URLs in Map Widget
 The standard Map widget doesn't support SEF URLs. Any URL that you put inside the _Content_ area or a _Link_ of any item will never be processed by the SEF (router) plugin, i.e. the URL will always be displayed "as is". See the screenshot below:
 
-![Map widget settings with URLs and links](https://raw.githubusercontent.com/wiki/rvalitov/widgetkit-map-ex/images/map-widget-links.jpg)
+![Map widget settings with URLs and links](https://raw.githubusercontent.com/wiki/rvalitov/widgetkit-map-ex/images/map-widget-links.jpeg)
 
 In this case above the rendered widget will have non-SEF URLs, because they are not supported by the original Yootheme widget:
 
