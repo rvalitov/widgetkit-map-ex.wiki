@@ -1,5 +1,11 @@
 *This section describes how to customize marker's pin image.*
 
+# Notice for users of Widgetkit 2.7.x
+Standard Map Widget since version 2.7.x has _"Custom Marker"_ field near _"Location"_ field, see the screenshot below.
+
+![Map Widget 2.7.x custom marker field](https://raw.githubusercontent.com/wiki/rvalitov/widgetkit-map-ex/images/ignore-marker-field.jpeg)
+
+This field is intended to add some functionality to customize markers, but still it lacks features that the MapEx originally provides. Because the MapEx is based on Widgetkit, this field also automatically appears in the MapEx widget, too. But MapEx ignores this field. Please, don't use it. This field will be removed in the future versions of the MapEx widget to eliminate possible misunderstanding.
 
 # The default image
 The widget uses the red pin as the default marker's pin icon:
