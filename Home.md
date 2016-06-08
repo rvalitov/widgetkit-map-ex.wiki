@@ -18,6 +18,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 * [Map Types](https://github.com/rvalitov/widgetkit-map-ex/wiki/Map-types) 
 * [Map Controls](https://github.com/rvalitov/widgetkit-map-ex/wiki/Map-controls)
 * [Map Styling](https://github.com/rvalitov/widgetkit-map-ex/wiki/Map-styling)
+* [Markers Clustering](https://github.com/rvalitov/widgetkit-map-ex/wiki/Markers-Clustering)
 * [Display MapEx inside other widgets and UIKit components](https://github.com/rvalitov/widgetkit-map-ex/wiki/Display-MapEx-inside-other-widgets-and-UIKit-components)
 * [Support of SEF (search engine friendly) URLs](https://github.com/rvalitov/widgetkit-map-ex/wiki/Support-of-SEF-URLs)
 * [How to show map in lightbox (modal dialog)](https://github.com/rvalitov/widgetkit-map-ex/wiki/How-to-show-map-in-lightbox)
