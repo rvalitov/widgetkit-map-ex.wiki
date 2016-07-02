@@ -28,6 +28,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 
 ## How to contribute
 * [Improvement of the Widget](https://github.com/rvalitov/widgetkit-map-ex/wiki/Improvement-of-the-widget)
+* [Translation issues](https://github.com/rvalitov/widgetkit-map-ex/wiki/Translation-issues)
 * [Improvement of the Wiki](https://github.com/rvalitov/widgetkit-map-ex/wiki/Improvement-of-the-wiki)
 
 ## Troubleshooting
@@ -35,6 +36,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 If you experience problems with the widget or it doesn't work as expected, then please, read the following articles:
 
 * [Some fields are missing](https://github.com/rvalitov/widgetkit-map-ex/wiki/Some-fields-are-missing)
+* [Translation issues](https://github.com/rvalitov/widgetkit-map-ex/wiki/Translation-issues)
 * [Capturing Debug Output](https://github.com/rvalitov/widgetkit-map-ex/wiki/Capturing-debug-output)
 * [MapEx and conflicts with other plugins](https://github.com/rvalitov/widgetkit-map-ex/wiki/MapEx-and-other-plugins)
 * [Prerelease versions](https://github.com/rvalitov/widgetkit-map-ex/wiki/Prerelease-versions)
