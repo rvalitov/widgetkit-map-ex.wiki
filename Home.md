@@ -12,6 +12,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 
 ## Documentation
 * [First steps](https://github.com/rvalitov/widgetkit-map-ex/wiki/First-steps)
+* [Enter Google Maps API Key](https://github.com/rvalitov/widgetkit-map-ex/wiki/Enter-Google-Maps-API-Key)
 * [Responsive Behavior](https://github.com/rvalitov/widgetkit-map-ex/wiki/Responsive-behavior)
 * [Map Types](https://github.com/rvalitov/widgetkit-map-ex/wiki/Map-types) 
 * [Map Controls](https://github.com/rvalitov/widgetkit-map-ex/wiki/Map-controls)
@@ -36,6 +37,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 If you experience problems with the widget or it doesn't work as expected, then please, read the following articles:
 
 * [Some fields are missing](https://github.com/rvalitov/widgetkit-map-ex/wiki/Some-fields-are-missing)
+* [Google Maps API error: MissingKeyMapError](https://github.com/rvalitov/widgetkit-map-ex/issues/43)
 * [Translation issues](https://github.com/rvalitov/widgetkit-map-ex/wiki/Translation-issues)
 * [Capturing Debug Output](https://github.com/rvalitov/widgetkit-map-ex/wiki/Capturing-debug-output)
 * [MapEx and conflicts with other plugins](https://github.com/rvalitov/widgetkit-map-ex/wiki/MapEx-and-other-plugins)
