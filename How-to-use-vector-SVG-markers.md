@@ -2,7 +2,7 @@
 Usually you set markers as transparent PNG images. Besides, you can use vector images in SVG format. Vector images have higher quality and can be used to achieve a high resolution output on modern smartphones with high resolution screens (e.g. Retina display on iPhone).
 
 ## What you should know when using SVG
-The MapEx widget supports map markers in SVG format. And usually it will display fine in Google Chrome. However, some browsers (e.g. Firefox) will not display markers in SVG (you will see empty map without markers). To fix there is a [solution](http://stackoverflow.com/a/24280941) to modify your SVG file by defining `width` and `height` parameters. Example:
+The MapEx widget supports map markers in SVG format. And usually it will display fine in Google Chrome. However, some browsers (e.g. Firefox) will not display markers in SVG (you will see empty map without markers). To fix there is a [solution](http://stackoverflow.com/a/24280941) to modify your SVG file by setting `x`, `y`, `width` and `height` parameters to desired (non-zero) dimensions. Example:
 
 ```svg
 <?xml version="1.0" encoding="utf-8"?>
