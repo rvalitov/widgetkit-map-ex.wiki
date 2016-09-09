@@ -13,7 +13,7 @@ The widget uses the red pin as the default marker's pin icon:
 ![Default MapEx widget marker pin icon](https://raw.githubusercontent.com/wiki/rvalitov/widgetkit-map-ex/images/default-marker.jpg)
 
 # The pin image
-You can use any valid image image supported by web browser as marker's pin icon. I suggest using PNG with transparency or SVG. A pin image has an anchor - it's a place where the icon's hotspot is located. For "pin-like" icons the hotspot is set to the end of the pin. You can choose any position for the hotspot as you like to achieve best icon positioning and visual results. The hotspot is defined by 2 parameters in the widget: the _X_ and the _Y_ coordinates. The coordinates are set in pixels and are relative to the the image's dimensions, so that:
+You can use any valid image image supported by web browser as marker's pin icon. I suggest using PNG with transparency or SVG ([read more](https://github.com/rvalitov/widgetkit-map-ex/wiki/How-to-use-vector-SVG-markers) about important recommendations when using SVG). A pin image has an anchor - it's a place where the icon's hotspot is located. For "pin-like" icons the hotspot is set to the end of the pin. You can choose any position for the hotspot as you like to achieve best icon positioning and visual results. The hotspot is defined by 2 parameters in the widget: the _X_ and the _Y_ coordinates. The coordinates are set in pixels and are relative to the the image's dimensions, so that:
 * the bottom left corner of the image is a starting zero-point (0,0); 
 * axes have standard orientation: the X to the right; Y to the top.
 
