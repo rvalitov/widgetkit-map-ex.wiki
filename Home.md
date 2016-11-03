@@ -40,6 +40,7 @@ If you experience problems with the widget or it doesn't work as expected, then 
 
 * [Some fields are missing](https://github.com/rvalitov/widgetkit-map-ex/wiki/Some-fields-are-missing)
 * [Google Maps API error: MissingKeyMapError](https://github.com/rvalitov/widgetkit-map-ex/issues/43)
+* [Google Maps key problem: server key (with IP restriction) is not working](https://github.com/rvalitov/widgetkit-map-ex/issues/59)
 * [Translation issues](https://github.com/rvalitov/widgetkit-map-ex/wiki/Translation-issues)
 * [Capturing Debug Output](https://github.com/rvalitov/widgetkit-map-ex/wiki/Capturing-debug-output)
 * [MapEx and conflicts with other plugins](https://github.com/rvalitov/widgetkit-map-ex/wiki/MapEx-and-other-plugins)
