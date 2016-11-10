@@ -38,6 +38,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 
 If you experience problems with the widget or it doesn't work as expected, then please, read the following articles:
 
+* [**Do it first!** Widget validation checks](https://github.com/rvalitov/widgetkit-map-ex/wiki/Widget-Validation-Checks)
 * [Some fields are missing](https://github.com/rvalitov/widgetkit-map-ex/wiki/Some-fields-are-missing)
 * [Google Maps API error: MissingKeyMapError](https://github.com/rvalitov/widgetkit-map-ex/issues/43)
 * [Google Maps key problem: server key (with IP restriction) is not working](https://github.com/rvalitov/widgetkit-map-ex/issues/59)
