@@ -44,9 +44,15 @@ If any of the API above is not listed or disabled in your case, then, please, en
 ![Google API Library](https://raw.githubusercontent.com/wiki/rvalitov/widgetkit-map-ex/images/google-maps-api-list.jpg)
 
 ## Set the Google Maps API key in the widget
-You can enter the Google Maps API key in the "Global Settings" tab, see the screenshot below:
+Newer versions of Widgetkit support Google Maps API key option natively. If you use Widgetkit version 2.7.5 or later, then you can configure the key value in the Widgetkit's settings:
+
+![Google Maps API key settings of Widgetkit](https://raw.githubusercontent.com/wiki/rvalitov/widgetkit-map-ex/images/widgetkit-settings.jpg)
+
+For older versions of the Widgetkit you can enter the Google Maps API key in the "Global Settings" tab, see the screenshot below:
 
 ![Google Maps API key settings for Yootheme Map Widget](https://raw.githubusercontent.com/wiki/rvalitov/widgetkit-map-ex/images/api-key.jpeg)
+
+In any case we allow you to verify the key and will show the error messages if the key doesn't work.
  
 ### Notes
 The Google Maps API key setting is global. It means that if you set or change it once for any single widget, then all other MapEx widgets will automatically use the new key.
