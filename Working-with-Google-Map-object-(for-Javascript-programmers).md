@@ -9,7 +9,6 @@ Global Javascript functions available:
 * `function getWidgetkitMap(id)` - returns map object for specified id or null if object with this id not found.
 
 # Map object usage examples (Javascript)
-### Detecting the id
 
 It may not be obvious how to know the id of desired map if the id is generated randomly. In this case you may put the widget inside a div with predefined HTML _id_ attribute, e.g.:
 
@@ -19,32 +18,27 @@ It may not be obvious how to know the id of desired map if the id is generated r
 </div>
 ```
 
-In this case you can get the id of the widgetkit with the following code:
+Now we can use the following Javascript code as an example:
 
 ```javascript
 <script>
-	jQuery(document).ready(function($){
-		var map_id=$('#my_map>div').attr('id');
+	jQuery(function($){
+		//Get the id of the widget based on the HTML container id:
+		var map_id = $('#my_map>div').attr('id');
+		if (!map_id){
+			console.log("Error! MapEx widget not found");
+			return;
+		}
+		
+		//Get the map object by its widget id
+		var map_object = getWidgetkitMap(map_id);
+		if (!map_object){
+			console.log("Error! Failed to get the MapEx object");
+			return;
+		}
+
+		//Now you can interact with the map object, for example, let's change the zoom level of the map
+		map_object.setZoom(8); 
 	});
-</script>
-```
-
-### Getting the map object
-
-Now we can get the map object by its id:
-
-```javascript
-<script>
-	var map_object=getWidgetkitMap(map_id);
-</script>
-```
-
-### Interacting with the map object
-
-Assume, we want to change the zoom level of the map manually:
-
-```javascript
-<script>
-	map_object.setZoom(8);
 </script>
 ```
